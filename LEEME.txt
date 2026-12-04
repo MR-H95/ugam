@@ -1,0 +1,19 @@
+UGAM — proyecto listo para trabajar
+
+La aplicación crea sola el modelo completo (catálogos, ingeniero, supervisor,
+contrato, predio, visita, acta, enfoque diferencial, informes, fotos, roles).
+No ejecutes a mano el script corto. Usa una base vacía.
+
+1. En PostgreSQL crea una base vacía, por ejemplo ugam_db.
+2. Publica esta carpeta (Netlify, Vercel u otro que ejecute Node).
+3. Comando de build: npm run build
+4. Variable de entorno DATABASE_URL, por ejemplo:
+   postgres://USUARIO:CLAVE@HOST:5432/ugam_db
+   El servidor debe aceptar conexiones desde internet.
+5. En Netlify, antes de publicar, abre vite.config.ts y cambia
+   preset: "vercel" por preset: "netlify".
+6. Las cuentas se crean en la pantalla de ingreso.
+   Marca "Soy el jefe" solo para quien debe ver todos los contratos
+   y descargar el informe general en PDF.
+7. Predios y visitas nacen vacíos. Los catálogos (tipo de establecimiento,
+   sexo, etnia, Sisbén, etc.) ya vienen cargados.

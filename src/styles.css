@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f3efe6;
+  --color-surface: #fffdf8;
+  --color-ink: #1c2b24;
+  --color-muted: #5c6b63;
+  --color-primary: #1f6b4a;
+  --color-primary-ink: #f4faf6;
+  --color-accent: #e25b2a;
+  --color-line: #e3dccf;
+  --color-danger: #8d3b32;
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --radius-card: 1.1rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.ugam-map {
+  height: 16rem;
+  z-index: 0;
+}
+.login-fondo {
+  background-image: url("/ugam-logo.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.ugam-pin {
+  background: var(--color-primary);
+  border: 2px solid var(--color-surface);
+  border-radius: 999px;
+}
+
+.ugam-aviso {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  width: 100%;
+  border: 1px solid var(--color-line);
+  border-left-width: 6px;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  padding: 0.9rem 1rem;
+  box-shadow: 0 14px 32px rgb(28 43 36 / 14%);
+}
+.ugam-aviso-ok { border-left-color: var(--color-primary); }
+.ugam-aviso-error { border-left-color: var(--color-accent); }
+.ugam-aviso-icono {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+}
+.ugam-aviso-ok .ugam-aviso-icono { background: #e5f3ec; color: var(--color-primary); }
+.ugam-aviso-error .ugam-aviso-icono { background: #fde8df; color: var(--color-accent); }
+.ugam-aviso-titulo {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.ugam-aviso-texto {
+  margin-top: 0.15rem;
+  color: var(--color-muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.ugam-aviso-fijo {
+  position: fixed;
+  z-index: 40;
+  bottom: 1rem;
+  left: 50%;
+  width: min(26rem, calc(100vw - 1.5rem));
+  transform: translateX(-50%);
+  animation: ugam-aviso-entra 0.28s ease;
+}
+@keyframes ugam-aviso-entra {
+  from { opacity: 0; transform: translateX(-50%) translateY(14px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

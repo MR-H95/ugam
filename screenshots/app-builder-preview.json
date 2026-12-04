@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "UGAM · Seguimiento de visitas",
+      "hasCanvas": false,
+      "bodyTextLen": 1490,
+      "bodyTextHash": "b341d4f92dcc3b4501a0fe5c6736afb7ce5ae0f4ba0bb73dfe1f6e9221497508",
+      "bodyTextPrefix": "Unidad de Gestión Ambiental Municipal Seguimiento de visitas Con",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "UGAM · Seguimiento de visitas",
+      "hasCanvas": false,
+      "bodyTextLen": 1193,
+      "bodyTextHash": "4117e47d4f58644d100d928325b2395fa093a41655647616258ae8d8dbafc196",
+      "bodyTextPrefix": "Unidad de Gestión Ambiental Municipal Seguimiento de visitas Con",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
